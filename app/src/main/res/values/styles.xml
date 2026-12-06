@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Widget.GeoQuiz.Button" parent="Widget.AppCompat.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/geo_round</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Button.Primary">
+        <item name="android:background">@drawable/btn_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Button.Secondary">
+        <item name="android:background">@drawable/btn_secondary</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Button.Answer">
+        <item name="android:background">@drawable/btn_answer</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:maxLines">2</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.IconButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:background">@drawable/btn_back</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:padding">10dp</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Text" parent="">
+        <item name="android:fontFamily">@font/geo_round</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Text.Title">
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:shadowColor">@color/white</item>
+        <item name="android:shadowRadius">6</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Text.CardTitle">
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Text.Progress">
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Text.Feedback">
+        <item name="android:background">@drawable/feedback_bg</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Text.Score">
+        <item name="android:background">@drawable/card_bg</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Text.About">
+        <item name="android:background">@drawable/card_bg</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">20dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+
+    <style name="Widget.GeoQuiz.Card" parent="">
+        <item name="android:background">@drawable/card_bg</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Background" parent="">
+        <item name="android:scaleType">centerCrop</item>
+        <item name="android:src">@drawable/bg_sky</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="Widget.GeoQuiz.Avatar" parent="">
+        <item name="android:background">@drawable/avatar_bg</item>
+        <item name="android:clipToOutline">true</item>
+        <item name="android:scaleType">centerCrop</item>
+    </style>
+</resources>

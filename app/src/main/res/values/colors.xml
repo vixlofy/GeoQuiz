@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="navy">#14336B</color>
+    <color name="blue">#1E4A9E</color>
+    <color name="card">#EEF4FF</color>
+    <color name="stroke_light">#7FA6E0</color>
+    <color name="bar_fill">#CCE0FA</color>
+    <color name="bar_stroke">#B5CFF5</color>
+    <color name="button_secondary_fill">#F2F7FF</color>
+    <color name="feedback_fill">#FFD6DC</color>
+    <color name="feedback_stroke">#F2A0AA</color>
+    <color name="avatar_bg">#CCE0FA</color>
+    <color name="avatar_figure">#7FA6E0</color>
+    <color name="answer_default">#EEF4FF</color>
+    <color name="answer_green">#9BE56F</color>
+    <color name="answer_red">#FF8080</color>
+    <color name="status_bar">@color/navy</color>
+</resources>

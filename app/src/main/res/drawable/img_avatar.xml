@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Заглушка. Чтобы поставить свою фотографию: удалите этот файл и положите
+     в res/drawable файл img_avatar.png (или .jpg) — в layout ничего менять не нужно. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp" android:viewportWidth="120" android:viewportHeight="120">
+    <path android:fillColor="#CCE0FA" android:pathData="M0,0h120v120h-120z" />
+    <path android:fillColor="#7FA6E0"
+        android:pathData="M60,46m-22,0a22,22 0 1,0 44,0a22,22 0 1,0 -44,0" />
+    <path android:fillColor="#7FA6E0"
+        android:pathData="M14,120 C14,92 36,78 60,78 C84,78 106,92 106,120 Z" />
+</vector>

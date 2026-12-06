@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">Географический квиз</string>
+
+    <!-- главный экран -->
+    <string name="title_geo">Географический</string>
+    <string name="title_quiz">КВИЗ</string>
+    <string name="start">Начать</string>
+    <string name="back">Назад</string>
+    <string name="about_author">Об авторе</string>
+    <string name="flag_description">Флаг страны</string>
+
+    <!-- выбор уровня -->
+    <string name="levels_title">Выберите уровень</string>
+    <string name="level_europe">Страны Европы</string>
+    <string name="level_asia">Страны Азии</string>
+    <string name="level_capitals">Все страны</string>
+
+    <!-- викторина -->
+    <string name="progress">%1$d / %2$d</string>
+    <string name="wrong_answer">Неправильно!</string>
+    <string name="no_lives_left">Жизней не осталось</string>
+    <string name="lives_left_format">%1$s\n%2$s</string>
+    <plurals name="lives_left">
+        <item quantity="one">У вас осталась %d жизнь</item>
+        <item quantity="few">У вас осталось %d жизни</item>
+        <item quantity="many">У вас осталось %d жизней</item>
+        <item quantity="other">У вас осталось %d жизни</item>
+    </plurals>
+
+    <!-- результат -->
+    <string name="result_win">Поздравляем!\nУровень пройден!</string>
+    <string name="result_lose">Игра окончена!</string>
+    <string name="result_score">Ваш результат:\n%1$d из %2$d</string>
+    <string name="retry">Ещё раз</string>
+    <string name="to_menu">Выйти в меню</string>
+
+    <!-- экран автора -->
+    <string name="author_avatar_description">Фотография студента</string>
+    <string name="author_project_topic">Географический квиз</string>
+    <string name="author_student">ФИО студента</string>
+    <string name="author_group">4ХХ-ИС-23</string>
+    <string name="author_supervisor">ФИО руководителя</string>
+    <string name="author_about">Индивидуальный проект на тему «%1$s» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовила студентка группы 404ИС-23 Былич Виктория. Руководитель проекта Кусков Федор Витальевич.</string>
+
+    <!-- страны и столицы -->
+    <string name="country_fr">Франция</string>
+    <string name="capital_fr">Париж</string>
+    <string name="country_de">Германия</string>
+    <string name="capital_de">Берлин</string>
+    <string name="country_it">Италия</string>
+    <string name="capital_it">Рим</string>
+    <string name="country_es">Испания</string>
+    <string name="capital_es">Мадрид</string>
+    <string name="country_pt">Португалия</string>
+    <string name="capital_pt">Лиссабон</string>
+    <string name="country_pl">Польша</string>
+    <string name="capital_pl">Варшава</string>
+    <string name="country_se">Швеция</string>
+    <string name="capital_se">Стокгольм</string>
+    <string name="country_no">Норвегия</string>
+    <string name="capital_no">Осло</string>
+    <string name="country_gr">Греция</string>
+    <string name="capital_gr">Афины</string>
+    <string name="country_at">Австрия</string>
+    <string name="capital_at">Вена</string>
+    <string name="country_cz">Чехия</string>
+    <string name="capital_cz">Прага</string>
+    <string name="country_hu">Венгрия</string>
+    <string name="capital_hu">Будапешт</string>
+    <string name="country_nl">Нидерланды</string>
+    <string name="capital_nl">Амстердам</string>
+    <string name="country_be">Бельгия</string>
+    <string name="capital_be">Брюссель</string>
+    <string name="country_ch">Швейцария</string>
+    <string name="capital_ch">Берн</string>
+    <string name="country_dk">Дания</string>
+    <string name="capital_dk">Копенгаген</string>
+    <string name="country_fi">Финляндия</string>
+    <string name="capital_fi">Хельсинки</string>
+    <string name="country_ie">Ирландия</string>
+    <string name="capital_ie">Дублин</string>
+    <string name="country_jp">Япония</string>
+    <string name="capital_jp">Токио</string>
+    <string name="country_cn">Китай</string>
+    <string name="capital_cn">Пекин</string>
+    <string name="country_in">Индия</string>
+    <string name="capital_in">Дели</string>
+    <string name="country_kr">Южная Корея</string>
+    <string name="capital_kr">Сеул</string>
+    <string name="country_th">Таиланд</string>
+    <string name="capital_th">Бангкок</string>
+    <string name="country_vn">Вьетнам</string>
+    <string name="capital_vn">Ханой</string>
+    <string name="country_id">Индонезия</string>
+    <string name="capital_id">Джакарта</string>
+    <string name="country_tr">Турция</string>
+    <string name="capital_tr">Анкара</string>
+    <string name="country_kz">Казахстан</string>
+    <string name="capital_kz">Астана</string>
+    <string name="country_sa">Саудовская Аравия</string>
+    <string name="capital_sa">Эр-Рияд</string>
+    <string name="country_ir">Иран</string>
+    <string name="capital_ir">Тегеран</string>
+    <string name="country_my">Малайзия</string>
+    <string name="capital_my">Куала-Лумпур</string>
+    <string name="country_pk">Пакистан</string>
+    <string name="capital_pk">Исламабад</string>
+    <string name="country_ph">Филиппины</string>
+    <string name="capital_ph">Манила</string>
+    <string name="country_mn">Монголия</string>
+    <string name="capital_mn">Улан-Батор</string>
+    <string name="country_np">Непал</string>
+    <string name="capital_np">Катманду</string>
+    <string name="country_bd">Бангладеш</string>
+    <string name="capital_bd">Дакка</string>
+    <string name="country_ae">ОАЭ</string>
+    <string name="capital_ae">Абу-Даби</string>
+    <string name="guide">Справочник</string>
+    <string name="statistics">Статистика</string>
+    <string name="mistakes">Работа над ошибками</string>
+    <string name="no_mistakes">Ошибок нет!</string>
+    <string name="mode_title">Выберите режим</string>
+    <string name="mode_country">Страна по флагу</string>
+    <string name="mode_capital">Столица по стране</string>
+    <string name="mode_flag">Флаг по стране</string>
+    <string name="mode_mixed">Смешанный режим</string>
+    <string name="all_countries">Все страны</string>
+    <string name="ask_country">Какая это страна?</string>
+    <string name="ask_capital">Назовите столицу: %1$s</string>
+    <string name="ask_flag">Выберите флаг: %1$s</string>
+    <string name="ask_old_capital">Какая столица у этой страны?</string>
+    <string name="stats_format">Завершено игр: %1$d\nПобед: %2$d\nПоражений: %3$d\nЛучший результат: %4$d из 15\nПравильных попыток: %5$d%%</string>
+    <string name="guide_format">%1$s\nСтолица: %2$s</string>
+    <string name="mistake_format">%1$s\nВаш ответ: %2$s\nПравильный ответ: %3$s</string>
+    <string name="mistake_flag_format">%1$s\nСлева — ваш ответ, справа — верный</string>
+    <string name="flag_option">Вариант %1$d</string>
+</resources>

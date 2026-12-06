@@ -1,0 +1,1 @@
+National flag images: rendered from the vector drawings in PST-Flags (pst-flags), by Amit Manohar Manthanwar, copyright 2022–2023. Source: https://ctan.org/pkg/pst-flags ; https://github.com/manthanwar/PST-Flags . The PST-Flags package is licensed under the LaTeX Project Public License. PNG output is cropped and adapted for GeoQuiz.
